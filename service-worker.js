@@ -1,7 +1,7 @@
 /* Inventaire — service worker (version 3)
    Réseau d'abord : la tablette charge toujours la dernière version publiée
    quand elle a internet, et utilise la copie en mémoire hors connexion. */
-const CACHE = 'inventaire-le-meilleur-1';
+const CACHE = 'inventaire-le-meilleur-2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-inventaire-192.png', './icon-inventaire-512.png'];
 
 self.addEventListener('install', event => {
